@@ -1,0 +1,9 @@
+- **General**
+  - [Home](Home)
+  - [Installation](Home#installation)
+- **Reference**
+  - [Manifest (llm-cost.toml)](Manifest-Reference)
+  - [CLI Commands](CLI-Reference)
+- **Guides**
+  - [CI Integraton](GitHub-Actions)
+  - [Vantage Import](Vantage-Import)
